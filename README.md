@@ -1,2 +1,2 @@
 # Tisza-Manifesto-Tracker
-A bilingual TISZA manifesto tracker built as a project to learn local Ollama models. It turns manifesto commitments into trackable promises, checks them against news articles, and presents their status in Hungarian and English.
+I built this project to learn how to run local Ollama models on my laptop and explore how they could help track political promises. It turns commitments in the TISZA manifesto into trackable items, checks them against news articles, and presents their reported status on a website. I couldn’t find an existing tracker that was available in both Hungarian and English, so I made one. I’m happy with how the website turned out.
